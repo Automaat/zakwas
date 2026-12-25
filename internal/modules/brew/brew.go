@@ -206,7 +206,7 @@ func (s source) cmd(sub, rest []string, stream bool) runner.Cmd {
 // installerCommit pins the Homebrew installer script, so a compromised or
 // broken upstream HEAD can't reach machines until Renovate proposes it.
 // renovate: datasource=git-refs depName=https://github.com/Homebrew/install branch=main
-const installerCommit = "8c82c081753d4263da0cfe615ef8d9433425f22b"
+const installerCommit = "1df8e3f87f3a84ebc3ec2ebde1e17fcd44909b68"
 
 // homebrewInstall primes sudo while a terminal is attached, so the official
 // installer can run NONINTERACTIVE (no "press RETURN") with cached credentials.
